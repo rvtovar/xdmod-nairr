@@ -96,6 +96,9 @@
     "pi": {
         "$ref": "datawarehouse.d/ref/group-by-common.json#/pi"
     },
+    "pi_institution": {
+        "$ref": "datawarehouse.d/ref/group-by-common.json#/pi_institution"
+    },
     "provider": {
         "$ref": "datawarehouse.d/ref/group-by-common.json#/provider"
     },

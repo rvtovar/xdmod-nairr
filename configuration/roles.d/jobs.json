@@ -46,6 +46,10 @@
           "realm": "Jobs",
           "group_by": "pi"
         },
+	{
+          "realm": "Jobs",
+          "group_by": "pi_institution"
+        },
         {
           "realm": "Jobs",
           "group_by": "qos"
