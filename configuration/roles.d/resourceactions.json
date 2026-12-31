@@ -28,7 +28,7 @@
                 },
                 {
                     "realm": "ResourceActions",
-                    "group_by": "pi_xrasorganization"
+                    "group_by": "pi_organization"
                 },
                 {
                     "realm": "ResourceActions",
@@ -80,7 +80,7 @@
                 },
                 {
                     "realm": "ResourceActions",
-                    "group_by": "pi_xrasorganization"
+                    "group_by": "pi_organization"
                 },
                 {
                     "realm": "ResourceActions",

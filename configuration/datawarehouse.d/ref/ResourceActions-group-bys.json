@@ -185,26 +185,27 @@
         "name": "Project PI"
     },
     "pi_organization": {
+        "attribute_table": "xras_organizations",
         "attribute_table_schema": "modw_resourceactions",
         "attribute_to_aggregate_table_key_map": [
             {
-                "pi_organization_id": "pi_organization_id"
+                "xras_organization_id": "pi_organization_id"
             }
         ],
         "attribute_values_query": {
             "joins": [
                 {
-                    "name": "pi_organizations"
+                    "name": "xras_organizations"
                 }
             ],
             "orderby": [
-                "pi_organization_id"
+                "xras_organization_id"
             ],
             "records": {
-                "id": "pi_organization_id",
-                "name": "pi_organization_name",
-                "order_id": "pi_organization_id",
-                "short_name": "pi_organization_display_name"
+                "id": "xras_organization_id",
+                "name": "xras_organization_name",
+                "order_id": "xras_organization_id",
+                "short_name": "xras_organization_name"
             }
         },
         "category": "Administrative",
@@ -216,7 +217,7 @@
         },
         "data_sort_order": null,
         "description_html": "TODO",
-        "name": "pi_organization"
+        "name": "Project PI Organization"
     },
     "action_type": {
         "attribute_table_schema": "modw_resourceactions",
